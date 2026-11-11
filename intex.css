@@ -1,0 +1,64 @@
+:root {
+    --roblox-red: #E2231A;
+    --roblox-black: #191B1D;
+    --roblox-white: #FFFFFF;
+    --roblox-gray: #010808;
+    --roblox-blue: #00A2FF;
+    --roblox-green: #00B06F;
+    --roblox-yellow: #F7C52B;
+}
+
+body {
+    background-color: var(--roblox-black);
+    color: var(--roblox-white);
+    font-family: Arial, sans-serif;
+}
+
+button {
+    background-color: var(--roblox-red);
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #B91C14;
+}
+
+.galeria {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.galeria img {
+    width: 200px !important;
+    height: 200px !important;
+    object-fit: cover;
+    display: block;
+}
+
+.titulo {
+    font-size: 50px;
+    color: white;
+    background-color: black;
+
+    padding: 15px;
+    border-radius: 10px;
+    width: fit-content;
+}
+
+.avatar {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+
+    width: 120px;
+    height: 120px;
+
+    object-fit: cover;
+    border-radius: 50%;
+    border: 3px solid white;
+}
